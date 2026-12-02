@@ -1,7 +1,5 @@
 package lesson10
 
-package lesson10
-
 private const val PLAYER_WIN = 1
 private const val COMPUTER_WIN = -1
 private const val DRAW = 0
