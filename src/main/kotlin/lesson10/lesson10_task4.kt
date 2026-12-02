@@ -1,18 +1,24 @@
 package lesson10
 
+package lesson10
+
+private const val PLAYER_WIN = 1
+private const val COMPUTER_WIN = -1
+private const val DRAW = 0
+
 fun main() {
     var wins = 0
 
     while (true) {
         val result = playRound()
-        if (result == 1) {
+        if (result == PLAYER_WIN) {
             wins++
         }
 
         println("Хотите бросить кости еще раз? Введите Да или Нет")
-        val answer = readLine()
+        val answer = readLine()?.trim()
 
-        if (answer != "Да") {
+        if (answer?.equals("да", ignoreCase = true) != true) {
             println("Игра окончена. Вы выиграли $wins раз(а).")
             break
         }
@@ -32,12 +38,12 @@ fun playRound(): Int {
 
     if (player > computer) {
         println("Победило человечество!")
-        return 1
+        return PLAYER_WIN
     } else if (computer > player) {
         println("Победила машина!")
-        return -1
+        return COMPUTER_WIN
     } else {
         println("Победила дружба!")
-        return 0
+        return DRAW
     }
 }
