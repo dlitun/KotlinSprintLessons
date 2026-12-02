@@ -15,8 +15,8 @@ private val savedCart = listOf(
 )
 
 fun main() {
-    val login = "user@example.com"
-    val password = "qwerty123"
+    val login = VALID_LOGIN
+    val password = VALID_PASSWORD
 
     val token = authorize(login, password)
     if (token == null) {
