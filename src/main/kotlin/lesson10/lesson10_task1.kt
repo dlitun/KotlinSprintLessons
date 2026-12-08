@@ -9,7 +9,7 @@ fun main() {
     printResult(playerRoll, computerRoll)
 }
 
-fun rollDice(): Int = (1..6).random()
+private fun rollDice(): Int = (1..6).random()
 
 fun printResult(player: Int, computer: Int) {
     println("Игрок бросил кость: $player")
