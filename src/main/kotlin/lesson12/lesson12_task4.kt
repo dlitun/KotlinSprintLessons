@@ -1,8 +1,10 @@
 package lesson12
 
+private const val KELVIN_OFFSET = 273
+
 class WeatherDayV4(dayTemperatureKelvin: Int, nightTemperatureKelvin: Int, precipitation: Boolean) {
-    val dayTemperature: Int = dayTemperatureKelvin - 273
-    val nightTemperature: Int = nightTemperatureKelvin - 273
+    val dayTemperature: Int = dayTemperatureKelvin - KELVIN_OFFSET
+    val nightTemperature: Int = nightTemperatureKelvin - KELVIN_OFFSET
     val hasPrecipitation: Boolean = precipitation
 
     init {
