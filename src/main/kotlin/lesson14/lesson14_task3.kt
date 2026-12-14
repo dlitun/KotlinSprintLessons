@@ -2,6 +2,9 @@ package lesson14
 
 import kotlin.math.PI
 
+private const val BLACK = "чёрный"
+private const val WHITE = "белый"
+
 abstract class Figure(val color: String) {
     abstract fun calculateArea(): Double
     abstract fun calculatePerimeter(): Double
@@ -25,11 +28,11 @@ class Rectangle(
 
 fun main() {
     val figures: List<Figure> = listOf(
-        Circle("чёрный", 5.0),
-        Rectangle("чёрный", 4.0, 6.0),
-        Circle("белый", 3.0),
-        Rectangle("белый", 2.0, 8.0),
-        Circle("чёрный", 7.0),
+        Circle(BLACK, 5.0),
+        Rectangle(BLACK, 4.0, 6.0),
+        Circle(WHITE, 3.0),
+        Rectangle(WHITE, 2.0, 8.0),
+        Circle(BLACK, 7.0),
     )
 
     var blackPerimeterSum = 0.0
@@ -37,8 +40,8 @@ fun main() {
 
     for (figure in figures) {
         when (figure.color) {
-            "чёрный" -> blackPerimeterSum += figure.calculatePerimeter()
-            "белый" -> whiteAreaSum += figure.calculateArea()
+            BLACK -> blackPerimeterSum += figure.calculatePerimeter()
+            WHITE -> whiteAreaSum += figure.calculateArea()
         }
     }
 
