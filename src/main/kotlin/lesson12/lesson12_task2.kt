@@ -1,9 +1,9 @@
 package lesson12
 
 class WeatherDayV2(
-    var dayTemperature: Int,
-    var nightTemperature: Int,
-    var hasPrecipitation: Boolean,
+    val dayTemperature: Int,
+    val nightTemperature: Int,
+    val hasPrecipitation: Boolean,
 ) {
     fun printWeather() {
         val precipitation = if (hasPrecipitation) "есть" else "нет"
